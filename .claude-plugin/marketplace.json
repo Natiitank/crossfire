@@ -1,0 +1,12 @@
+{
+  "name": "crossfire-marketplace",
+  "description": "Decision debates with labelled numbers.",
+  "owner": { "name": "Natiitank" },
+  "plugins": [
+    {
+      "name": "crossfire",
+      "source": "./plugins/crossfire",
+      "description": "Get a decision where every number is marked sourced or guess."
+    }
+  ]
+}

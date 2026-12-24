@@ -1,0 +1,7 @@
+{
+  "name": "crossfire",
+  "version": "0.1.0",
+  "description": "Four agents debate your decision and return one answer, with every number marked sourced or guess.",
+  "author": { "name": "Natiitank" },
+  "license": "MIT"
+}
